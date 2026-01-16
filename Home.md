@@ -18,3 +18,6 @@ Simply place all the images you want to use for a specific beastform inside its 
 QuickActions.Beastform();
 ```
 
+When the system is updated, these settings will be lost. To prevent this, enable the 'Auto Update Beastform Paths' setting, which automatically restores them upon detecting an update. Before enabling this, ensure the correct path is entered in the 'Beastform Root Folder' field.
+
+
