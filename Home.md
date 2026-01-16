@@ -9,9 +9,10 @@ QuickActions.Features('Chain Lightning');
 This function creates a folder structure in a selected path. Once created, you can add images to each beastform folder. This is the fastest way to bulk-assign images to your beastforms.
 
 Example: The structure will look like this:
-RootFolder/Tier1/AgileScout
-RootFolder/Tier1/AquaticScout
-RootFolder/Tier1/HouseholdFriend
+
+* RootFolder/Tier1/AgileScout
+* RootFolder/Tier1/AquaticScout
+* RootFolder/Tier1/HouseholdFriend
 
 <p align="center"><img width="400" src="https://github.com/brunocalado/daggerheart-quickactions/blob/main/docs/beastformfolders.webp?raw=true"></p>
 
