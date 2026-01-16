@@ -1,5 +1,6 @@
 # Chain Lightning
 GM use only. Player rolls spellcasting and damage. GM enters values into this macro after selecting the source token.
+
 ```javascript
 QuickActions.Features('Chain Lightning');
 ```
@@ -12,7 +13,11 @@ RootFolder/Tier1/AgileScout
 RootFolder/Tier1/AquaticScout
 RootFolder/Tier1/HouseholdFriend
 
+<p align="center"><img width="400" src="https://github.com/brunocalado/daggerheart-quickactions/blob/main/docs/beastformfolders.webp?raw=true"></p>
+
 Simply place all the images you want to use for a specific beastform inside its corresponding folder (e.g., the AgileScout folder).
+
+<p align="center"><img width="400" src="https://github.com/brunocalado/daggerheart-quickactions/blob/main/docs/beastformmain.webp?raw=true"></p>
 
 ```javascript
 QuickActions.Beastform();
@@ -20,4 +25,4 @@ QuickActions.Beastform();
 
 When the system is updated, these settings will be lost. To prevent this, enable the 'Auto Update Beastform Paths' setting, which automatically restores them upon detecting an update. Before enabling this, ensure the correct path is entered in the 'Beastform Root Folder' field.
 
-
+<p align="center"><img width="400" src="https://github.com/brunocalado/daggerheart-quickactions/blob/main/docs/beastformsettings.webp?raw=true"></p>
