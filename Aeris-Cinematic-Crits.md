@@ -1,5 +1,7 @@
 # Aeris Cinematic Crits
 
+Required Modules: **Aeris Core and Aeris Cinematic Crits**
+
 You can use Aeris Cinematic Crits module with Daggerheart system. Follow the steps:
 
 1. Import the macro AerisCinematicCritsforDaggerheart to the world. Just drag it from the compendium to the world.
