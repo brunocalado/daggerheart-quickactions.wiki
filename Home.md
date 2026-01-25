@@ -1,3 +1,31 @@
+# Fate Roll
+
+Request a fate roll.
+
+Hope
+```javascript
+QuickActions.Fate('hope');
+```
+
+Fear
+```javascript
+QuickActions.Fate('fear');
+```
+
+If you add the `ask` it will ask the user to pick a die.
+```javascript
+QuickActions.Fate('hope', 'ask');
+// Or
+QuickActions.Fate('fear', 'ask');
+```
+
+Use the system fate roll
+```javascript
+QuickActions.Fate('hope', "system");
+// Or
+QuickActions.Fate('fear', "system");
+```
+
 # Chain Lightning
 GM use only. Player rolls spellcasting and damage. GM enters values into this macro after selecting the source token.
 
